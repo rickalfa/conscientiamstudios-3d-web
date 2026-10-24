@@ -3,17 +3,22 @@
 // Importar Bootstrap CSS (si no lo haces vía SCSS)
 // import 'bootstrap/dist/css/bootstrap.min.css';
 
-//import './js/mainthree.js'
-//
+
 //import 'js/bootstrap.js'
+
+
 
 import './styles/mybootssaas.scss';
 
 import './js/mainthree.js';
 
 
+import { appContext } from './app/AppContext';
+
+
 // Importar Bootstrap JS (incluye Popper.js automáticamente)
 import * as bootstrap from 'bootstrap';
+
 
 
 
@@ -32,11 +37,14 @@ import { insertarContenido } from './app/home/home';
 console.log('Vite y TypeScript están funcionando!');
 console.log('Bootstrap versión:', bootstrap.Collapse.VERSION); // Ejemplo para verificar Bootstrap
 
-// Tu código TypeScript aquí
-document.addEventListener('DOMContentLoaded', () => {
-  
 
-    
+// Tu código TypeScript aquí
+document.addEventListener('DOMContentLoaded', async () => {
+  
+ console.log('AppContext Load await');
+    await appContext.initialize();
+
+
    
 
     // Ejemplo de un componente Bootstrap (un botón)
@@ -59,7 +67,6 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
 
-
    
 
     // Inicializar un tooltip de Bootstrap (requiere que Bootstrap JS esté importado)
@@ -67,4 +74,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // const tooltipList = tooltipTriggerList.map(function (tooltipTriggerEl) {
     //     return new bootstrap.Tooltip(tooltipTriggerEl);
     // });
+
+
+
 });

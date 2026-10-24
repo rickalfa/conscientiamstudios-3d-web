@@ -47,7 +47,18 @@ const clock = new THREE.Clock();
 
     renderer.setSize( window.innerWidth, window.innerHeight );
     const canvas = document.getElementById("back3d");
-    canvas.appendChild( renderer.domElement );
+
+    // Comprovamos si el canva esta inicializado correctamente
+    if (canvas != null) {
+      
+      canvas.appendChild( renderer.domElement );
+
+    }else{
+
+      console.log(" no se pudo cargar el Canvas ");
+
+    }
+    
 
     let mixer;
     let mixer01;
