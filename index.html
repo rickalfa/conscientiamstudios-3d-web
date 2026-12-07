@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Conscientiamstudios</title>
+  <title>ConscientiamStudios | Estudio 3D, Software &amp; Videogames</title>
 
   <link rel="icon" type="image/x-icon" href="/resources/imgs/logo_ccts_02_FAVICON.png">
 
@@ -15,104 +15,38 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
-
-  
 </head>
 
 <body style="background-color: black;">
 
-  <!-- #region 3D -->
-  <div id="back3d"></div>
-  <!-- #END-region 3D -->
+  <!-- #region CAPA 3D (Three.js) -->
+  <div id="back3d" aria-hidden="true"></div>
+  <!-- #endregion CAPA 3D -->
 
-  <!-- CENTER CONTENT MESSAGE -->
-  <div id="scene-fadeout" class="overlay-center">
-    <h1>Bienvenido ¡</h1>
+  <!-- MENSAJE DE BIENVENIDA -->
+  <div id="scene-fadeout" class="overlay-center" aria-hidden="true">
+    <p class="h1">Bienvenido ¡</p>
     <p>a ConscientiamStudios gracias por visitar nuestra Web</p>
   </div>
 
-  <!-- START VIZUAL -->
+  <!-- #region CAPA UI PRINCIPAL -->
   <div id="vizual">
+    <main>
+      <!-- HERO HUD -->
+      <div
+        id="scene-main"
+        class="jumbotron jumbotron-fluid bg-dark"
+        style="--bs-bg-opacity: 0.35; min-height: 100vh;"
+      ></div>
 
-    <!-- JUMBOTRON -->
-    <div id="scene-main" class="jumbotron jumbotron-fluid bg-dark" style="--bs-bg-opacity: 0.4; height: 100vh;">
-      <div class="container text-light">
-        <h1 class="display-4">ConscientiamStudios</h1>
-        <p class="lead">estudio de desarrollo de software&videogame</p>
+      <!-- SECCIONES DINÁMICAS DEL ESTUDIO -->
+      <div id="seccionmain"></div>
+    </main>
 
-        <div class="container-fluid">
-          <div class="row justify-content-center align-items-center g-2">
-
-            <div class="col"></div>
-
-            <div class="col">
-              <div class="d-flex align-items-center"></div>
-            </div>
-
-            <div class="col">
-              <div class="d-flex align-items-center">
-                <div style="position: fixed; top:10%;">
-
-                  <img src="/resources/imgs/components/button_img_marco.png" alt="Marco">
-
-                  <section class="image-container">
-                    <img src="/resources/imgs/components/button_img_marco.png" alt="background" class="bg-img">
-                    <div class="content">
-                      <h3>Studio Indie videogame</h3>
-                      <p>and app webs</p>
-                    </div>
-                  </section>
-
-                  <section class="image-container">
-                    <img src="/resources/imgs/components/gui_consc_cuadro-04.png" alt="background" class="bg-img">
-                    <div class="content">
-                      <h2>Your Title</h2>
-                      <p>Your text goes here</p>
-                    </div>
-                  </section>
-
-                </div>
-              </div>
-            </div>
-
-          </div>
-        </div>
-
-      </div>
-    </div>
-    <!-- END JUMBOTRON -->
-
-    <!-- START SECTIONMAIN -->
-    <div id="seccionmain"></div>
-    <!-- END SECCIONMAIN -->
-
-
-<footer class="social-footer">
-    <a href="https://www.reddit.com/" class="social-hud-icon" target="_blank" aria-label="Reddit">
-        <span class="hud-x"></span>
-        <i class="bi bi-reddit"></i>
-    </a>
-
-    <a href="https://www.youtube.com/" class="social-hud-icon" target="_blank" aria-label="YouTube">
-        <span class="hud-x"></span>
-        <i class="bi bi-youtube"></i>
-    </a>
-
-    <a href="https://www.instagram.com/" class="social-hud-icon" target="_blank" aria-label="Instagram">
-        <span class="hud-x"></span>
-        <i class="bi bi-instagram"></i>
-    </a>
-
-    <a href="https://x.com/" class="social-hud-icon" target="_blank" aria-label="X">
-        <span class="hud-x"></span>
-        <i class="bi bi-twitter-x"></i>
-    </a>
-</footer>
-
-
-
+    <!-- FOOTER REDES SOCIALES HUD -->
+    <footer id="social-footer-root" class="social-footer"></footer>
   </div>
-  <!-- END VIZUAL -->
+  <!-- #endregion CAPA UI PRINCIPAL -->
 
   <!-- Entrada principal de Vite -->
   <script type="module" src="/src/main.ts"></script>

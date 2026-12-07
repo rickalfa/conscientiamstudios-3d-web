@@ -7,6 +7,12 @@ frontend:
     - sass
     - bootstrap
     - three.js
+  architecture:
+    models: "src/models/ (Interfaces y datos de dominio)"
+    components: "src/components/ (Componentes reutilizables tipados sobre BaseComponent)"
+    ui: "src/ui/ (UIManager y vistas HeroOverlayView, HomeContentView, MembersSectionView)"
+    three: "src/three/ (Scene3DManager desacoplado para modelos 3D)"
+    app: "src/app/ (AppContext y servicios transversales)"
 backend:
   framework: laravel
   language: php
@@ -15,8 +21,5 @@ interaction:
   - rotate
   - zoom
   - pan
-status: "fase inicial"
-help_needed:
-  - arquitectura
-  - buenas practicas
-  - integracion backend
+status: "arquitectura frontend modular establecida"
+context_file: "GEMINI.md"

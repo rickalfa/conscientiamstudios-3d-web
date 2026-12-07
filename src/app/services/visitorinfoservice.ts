@@ -1,14 +1,8 @@
-// src/app/services/VisitorInfoService.ts
+// src/app/services/visitorinfoservice.ts
 
-export interface VisitorInfo {
-    ip: string | null;
-    language: string;
-    languages: readonly string[];
-    timezone: string;
-    country?: string | null;
-    city?: string | null;
-    userAgent: string;
-}
+import type { VisitorInfo } from '../../models/Visitor.model';
+
+export type { VisitorInfo };
 
 export class VisitorInfoService {
     private visitorInfo: VisitorInfo | null = null;

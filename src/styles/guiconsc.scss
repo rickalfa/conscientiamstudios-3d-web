@@ -1,24 +1,60 @@
+// src/styles/guiconsc.scss
 
+.hero-hud-panel {
+  position: fixed;
+  top: 10%;
+  right: 3%;
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  pointer-events: auto;
+}
 
-#scene-main{
+.hud-info-card {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 270px;
+  min-height: 120px;
+  padding: 18px 24px;
+  background: rgba(8, 14, 18, 0.45);
+  text-align: center;
 
-    .image-container {
+  &__bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+    pointer-events: none;
+    filter: brightness(92%);
+  }
+
+  &__content {
     position: relative;
-    .bg-img {
-        width: 100%;
-        height: 9rem;
-        object-fit: cover;
-        filter: brightness(90%); // oscurece un poco la imagen
-    }
+    z-index: 1;
+    color: #ffffff;
+  }
 
-    .content {
-        position: absolute;
-        top: 50%;
-        left: 50%;
-       transform: translate(-50%, -50%);
-        color: white;
-        text-align: center;
-    }
-    }
+  &__title {
+    font-size: 1.15rem;
+    font-weight: 600;
+    margin-bottom: 4px;
+  }
 
+  &__subtitle {
+    font-size: 0.9rem;
+    margin-bottom: 0;
+    color: #b8e8e5;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero-hud-panel {
+    position: static;
+    margin-top: 1.5rem;
+  }
 }
